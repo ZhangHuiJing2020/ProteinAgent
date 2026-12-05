@@ -1,0 +1,65 @@
+{
+  "selected_on_validation": "forest",
+  "validation": {
+    "ridge": {
+      "spearman": 0.528602042691895,
+      "pearson_raw": 0.44336052447960017,
+      "mse_log1p": 0.029381308346374323,
+      "mse_raw": 0.11479272659832714,
+      "top20_overlap": 0.55,
+      "top20_precision_top_decile": 0.75,
+      "top20_mean_fitness": 0.9087487839028864,
+      "top_decile_threshold": 0.061259841843579965,
+      "n": 384
+    },
+    "forest": {
+      "spearman": 0.5539534339039538,
+      "pearson_raw": 0.5450966435052775,
+      "mse_log1p": 0.02481347955402824,
+      "mse_raw": 0.09505262200990583,
+      "top20_overlap": 0.5,
+      "top20_precision_top_decile": 0.65,
+      "top20_mean_fitness": 0.8473509758223825,
+      "top_decile_threshold": 0.061259841843579965,
+      "n": 384
+    }
+  },
+  "test": {
+    "ridge": {
+      "spearman": 0.5411021001084488,
+      "pearson_raw": 0.43608094621963156,
+      "mse_log1p": 0.028814516612129755,
+      "mse_raw": 0.13127050063373508,
+      "top20_overlap": 0.35,
+      "top20_precision_top_decile": 0.95,
+      "top20_mean_fitness": 1.8176833828993602,
+      "top_decile_threshold": 0.03524824580406997,
+      "n": 2048
+    },
+    "forest": {
+      "spearman": 0.5548707351097756,
+      "pearson_raw": 0.5071615609819548,
+      "mse_log1p": 0.02454261407662569,
+      "mse_raw": 0.12023183653879588,
+      "top20_overlap": 0.15,
+      "top20_precision_top_decile": 0.9,
+      "top20_mean_fitness": 1.2050230482799074,
+      "top_decile_threshold": 0.03524824580406997,
+      "n": 2048
+    }
+  },
+  "features": "4 × (20 one-hot + hydropathy + volume + charge) = 92",
+  "target": "log1p(published fitness)",
+  "forest": {
+    "trees": 96,
+    "min_samples_leaf": 2,
+    "max_features": 0.8,
+    "seed": 11
+  },
+  "ridge": {
+    "alpha": 10.0
+  },
+  "evolution_model": "forest, predeclared for uncertainty-aware acquisition; independent of baseline selection",
+  "top_k_definition": "k=20; overlap with true Top-20; precision among true test top-decile separately reported",
+  "generalization": "Random interpolation across four sites; does not demonstrate unseen-site/protein generalization."
+}

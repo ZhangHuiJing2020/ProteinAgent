@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "scope": "GB1 four-site retrospective experiment",
+  "hard_rules": [
+    {"rule": "standard_amino_acids_only", "allowed": "ACDEFGHIKLMNPQRSTVWY"},
+    {"rule": "allowed_positions", "positions": [39, 40, 41, 54]},
+    {"rule": "unique_and_unobserved", "note": "Measured variants excluded from each next-round batch"},
+    {"rule": "knowledge_mutation_limit", "default": 3, "note": "Compared with WT, not the previous-round variant"}
+  ],
+  "soft_priors": [
+    {"rule": "conservative_substitution", "weight_log_fitness": 0.05, "note": "Same broad property class; may exclude useful radical changes"},
+    {"rule": "supported_residues", "top_per_site": 6, "shrinkage_pseudocount": 8},
+    {"rule": "uncertainty_exploration", "weight": 0.35, "note": "RF tree spread is not a calibrated posterior"},
+    {"rule": "batch_diversity", "weight": 0.08, "distance": "minimum Hamming / 4"}
+  ],
+  "property_groups": {"hydrophobic": "AVILM", "aromatic": "FWY", "polar": "STNQ", "positive": "KRH", "negative": "DE", "special": "CGP"},
+  "scientific_caveats": ["Residue associations in multi mutants are not causal single-mutant effects", "Histidine charge is pH-dependent", "There is no universally beneficial conservative mutation", "No 3D structure or conservation evidence is used"],
+  "references": ["Kyte and Doolittle, J Mol Biol 1982, 157:105-132", "Wu et al., eLife 2016;5:e16965"]
+}

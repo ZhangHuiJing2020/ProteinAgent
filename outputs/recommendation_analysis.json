@@ -1,0 +1,1758 @@
+{
+  "position_analysis": [
+    {
+      "method": "random",
+      "position": 39,
+      "wild_type": "V",
+      "n_recommendations": 90,
+      "n_mutated": 84,
+      "mutation_rate": 0.9333333333333333,
+      "pool_mutation_rate": 0.95075,
+      "rate_ratio_vs_pool": 0.9816811289332983
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "wild_type": "D",
+      "n_recommendations": 90,
+      "n_mutated": 87,
+      "mutation_rate": 0.9666666666666667,
+      "pool_mutation_rate": 0.9525,
+      "rate_ratio_vs_pool": 1.0148731408573928
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "wild_type": "G",
+      "n_recommendations": 90,
+      "n_mutated": 79,
+      "mutation_rate": 0.8777777777777778,
+      "pool_mutation_rate": 0.945875,
+      "rate_ratio_vs_pool": 0.9280061083946375
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "wild_type": "V",
+      "n_recommendations": 90,
+      "n_mutated": 84,
+      "mutation_rate": 0.9333333333333333,
+      "pool_mutation_rate": 0.947125,
+      "rate_ratio_vs_pool": 0.9854383881043509
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "wild_type": "V",
+      "n_recommendations": 90,
+      "n_mutated": 79,
+      "mutation_rate": 0.8777777777777778,
+      "pool_mutation_rate": 0.95075,
+      "rate_ratio_vs_pool": 0.9232477284015543
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "wild_type": "D",
+      "n_recommendations": 90,
+      "n_mutated": 85,
+      "mutation_rate": 0.9444444444444444,
+      "pool_mutation_rate": 0.9525,
+      "rate_ratio_vs_pool": 0.9915427238261884
+    },
+    {
+      "method": "model",
+      "position": 41,
+      "wild_type": "G",
+      "n_recommendations": 90,
+      "n_mutated": 87,
+      "mutation_rate": 0.9666666666666667,
+      "pool_mutation_rate": 0.945875,
+      "rate_ratio_vs_pool": 1.0219814105105502
+    },
+    {
+      "method": "model",
+      "position": 54,
+      "wild_type": "V",
+      "n_recommendations": 90,
+      "n_mutated": 90,
+      "mutation_rate": 1.0,
+      "pool_mutation_rate": 0.947125,
+      "rate_ratio_vs_pool": 1.0558268443975187
+    },
+    {
+      "method": "rule_agent",
+      "position": 39,
+      "wild_type": "V",
+      "n_recommendations": 90,
+      "n_mutated": 79,
+      "mutation_rate": 0.8777777777777778,
+      "pool_mutation_rate": 0.95075,
+      "rate_ratio_vs_pool": 0.9232477284015543
+    },
+    {
+      "method": "rule_agent",
+      "position": 40,
+      "wild_type": "D",
+      "n_recommendations": 90,
+      "n_mutated": 83,
+      "mutation_rate": 0.9222222222222223,
+      "pool_mutation_rate": 0.9525,
+      "rate_ratio_vs_pool": 0.968212306794984
+    },
+    {
+      "method": "rule_agent",
+      "position": 41,
+      "wild_type": "G",
+      "n_recommendations": 90,
+      "n_mutated": 45,
+      "mutation_rate": 0.5,
+      "pool_mutation_rate": 0.945875,
+      "rate_ratio_vs_pool": 0.5286110744020087
+    },
+    {
+      "method": "rule_agent",
+      "position": 54,
+      "wild_type": "V",
+      "n_recommendations": 90,
+      "n_mutated": 90,
+      "mutation_rate": 1.0,
+      "pool_mutation_rate": 0.947125,
+      "rate_ratio_vs_pool": 1.0558268443975187
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 39,
+      "wild_type": "V",
+      "n_recommendations": 90,
+      "n_mutated": 71,
+      "mutation_rate": 0.7888888888888889,
+      "pool_mutation_rate": 0.95075,
+      "rate_ratio_vs_pool": 0.829754287550764
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 40,
+      "wild_type": "D",
+      "n_recommendations": 90,
+      "n_mutated": 74,
+      "mutation_rate": 0.8222222222222222,
+      "pool_mutation_rate": 0.9525,
+      "rate_ratio_vs_pool": 0.863225430154564
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 41,
+      "wild_type": "G",
+      "n_recommendations": 90,
+      "n_mutated": 23,
+      "mutation_rate": 0.25555555555555554,
+      "pool_mutation_rate": 0.945875,
+      "rate_ratio_vs_pool": 0.27017899358324887
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 54,
+      "wild_type": "V",
+      "n_recommendations": 90,
+      "n_mutated": 77,
+      "mutation_rate": 0.8555555555555555,
+      "pool_mutation_rate": 0.947125,
+      "rate_ratio_vs_pool": 0.9033185224289882
+    }
+  ],
+  "residue_analysis": [
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "Q",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 9,
+      "fraction": 0.1
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 8,
+      "fraction": 0.08888888888888889
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "N",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "T",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "G",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "V",
+      "is_mutation": false,
+      "property": "疏水",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "E",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "W",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "P",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "K",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "R",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "D",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "S",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "F",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "H",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 39,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 1,
+      "fraction": 0.011111111111111112
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "E",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 10,
+      "fraction": 0.1111111111111111
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "N",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 8,
+      "fraction": 0.08888888888888889
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "S",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "V",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "F",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "H",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "Q",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "P",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "W",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "D",
+      "is_mutation": false,
+      "property": "负电",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "G",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "K",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 40,
+      "aa": "R",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "G",
+      "is_mutation": false,
+      "property": "特殊",
+      "count": 11,
+      "fraction": 0.12222222222222222
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "F",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 8,
+      "fraction": 0.08888888888888889
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "K",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "S",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "N",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "E",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "R",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "T",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "H",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "P",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "W",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "Q",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "V",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 41,
+      "aa": "D",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 1,
+      "fraction": 0.011111111111111112
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 11,
+      "fraction": 0.12222222222222222
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "W",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 8,
+      "fraction": 0.08888888888888889
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "R",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "V",
+      "is_mutation": false,
+      "property": "疏水",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "Q",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "G",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "E",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "F",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "K",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "H",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "S",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "T",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "P",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "N",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "random",
+      "position": 54,
+      "aa": "D",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 1,
+      "fraction": 0.011111111111111112
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "W",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 12,
+      "fraction": 0.13333333333333333
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "V",
+      "is_mutation": false,
+      "property": "疏水",
+      "count": 11,
+      "fraction": 0.12222222222222222
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 9,
+      "fraction": 0.1
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 9,
+      "fraction": 0.1
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "H",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 9,
+      "fraction": 0.1
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "F",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "G",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "D",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "R",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "Q",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "E",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "N",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "K",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 2,
+      "fraction": 0.022222222222222223
+    },
+    {
+      "method": "model",
+      "position": 39,
+      "aa": "T",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 1,
+      "fraction": 0.011111111111111112
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "H",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 17,
+      "fraction": 0.18888888888888888
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "S",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 16,
+      "fraction": 0.17777777777777778
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "G",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 12,
+      "fraction": 0.13333333333333333
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 11,
+      "fraction": 0.12222222222222222
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "F",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "D",
+      "is_mutation": false,
+      "property": "负电",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "N",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "E",
+      "is_mutation": true,
+      "property": "负电",
+      "count": 1,
+      "fraction": 0.011111111111111112
+    },
+    {
+      "method": "model",
+      "position": 40,
+      "aa": "P",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 1,
+      "fraction": 0.011111111111111112
+    },
+    {
+      "method": "model",
+      "position": 41,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 48,
+      "fraction": 0.5333333333333333
+    },
+    {
+      "method": "model",
+      "position": 41,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 29,
+      "fraction": 0.32222222222222224
+    },
+    {
+      "method": "model",
+      "position": 41,
+      "aa": "S",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 10,
+      "fraction": 0.1111111111111111
+    },
+    {
+      "method": "model",
+      "position": 41,
+      "aa": "G",
+      "is_mutation": false,
+      "property": "特殊",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "model",
+      "position": 54,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 87,
+      "fraction": 0.9666666666666667
+    },
+    {
+      "method": "model",
+      "position": 54,
+      "aa": "T",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "rule_agent",
+      "position": 39,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 24,
+      "fraction": 0.26666666666666666
+    },
+    {
+      "method": "rule_agent",
+      "position": 39,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 19,
+      "fraction": 0.2111111111111111
+    },
+    {
+      "method": "rule_agent",
+      "position": 39,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 11,
+      "fraction": 0.12222222222222222
+    },
+    {
+      "method": "rule_agent",
+      "position": 39,
+      "aa": "V",
+      "is_mutation": false,
+      "property": "疏水",
+      "count": 11,
+      "fraction": 0.12222222222222222
+    },
+    {
+      "method": "rule_agent",
+      "position": 39,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 10,
+      "fraction": 0.1111111111111111
+    },
+    {
+      "method": "rule_agent",
+      "position": 39,
+      "aa": "W",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 8,
+      "fraction": 0.08888888888888889
+    },
+    {
+      "method": "rule_agent",
+      "position": 39,
+      "aa": "R",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "rule_agent",
+      "position": 40,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 27,
+      "fraction": 0.3
+    },
+    {
+      "method": "rule_agent",
+      "position": 40,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 15,
+      "fraction": 0.16666666666666666
+    },
+    {
+      "method": "rule_agent",
+      "position": 40,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 14,
+      "fraction": 0.15555555555555556
+    },
+    {
+      "method": "rule_agent",
+      "position": 40,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 12,
+      "fraction": 0.13333333333333333
+    },
+    {
+      "method": "rule_agent",
+      "position": 40,
+      "aa": "K",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 8,
+      "fraction": 0.08888888888888889
+    },
+    {
+      "method": "rule_agent",
+      "position": 40,
+      "aa": "D",
+      "is_mutation": false,
+      "property": "负电",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "rule_agent",
+      "position": 40,
+      "aa": "V",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "rule_agent",
+      "position": 41,
+      "aa": "G",
+      "is_mutation": false,
+      "property": "特殊",
+      "count": 45,
+      "fraction": 0.5
+    },
+    {
+      "method": "rule_agent",
+      "position": 41,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 17,
+      "fraction": 0.18888888888888888
+    },
+    {
+      "method": "rule_agent",
+      "position": 41,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 15,
+      "fraction": 0.16666666666666666
+    },
+    {
+      "method": "rule_agent",
+      "position": 41,
+      "aa": "F",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "rule_agent",
+      "position": 41,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "rule_agent",
+      "position": 54,
+      "aa": "G",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 47,
+      "fraction": 0.5222222222222223
+    },
+    {
+      "method": "rule_agent",
+      "position": 54,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 20,
+      "fraction": 0.2222222222222222
+    },
+    {
+      "method": "rule_agent",
+      "position": 54,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 16,
+      "fraction": 0.17777777777777778
+    },
+    {
+      "method": "rule_agent",
+      "position": 54,
+      "aa": "T",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "rule_agent",
+      "position": 54,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 39,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 21,
+      "fraction": 0.23333333333333334
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 39,
+      "aa": "V",
+      "is_mutation": false,
+      "property": "疏水",
+      "count": 19,
+      "fraction": 0.2111111111111111
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 39,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 15,
+      "fraction": 0.16666666666666666
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 39,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 13,
+      "fraction": 0.14444444444444443
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 39,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 11,
+      "fraction": 0.12222222222222222
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 39,
+      "aa": "W",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 7,
+      "fraction": 0.07777777777777778
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 39,
+      "aa": "R",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 4,
+      "fraction": 0.044444444444444446
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 40,
+      "aa": "D",
+      "is_mutation": false,
+      "property": "负电",
+      "count": 16,
+      "fraction": 0.17777777777777778
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 40,
+      "aa": "V",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 15,
+      "fraction": 0.16666666666666666
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 40,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 14,
+      "fraction": 0.15555555555555556
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 40,
+      "aa": "K",
+      "is_mutation": true,
+      "property": "正电",
+      "count": 12,
+      "fraction": 0.13333333333333333
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 40,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 12,
+      "fraction": 0.13333333333333333
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 40,
+      "aa": "Y",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 11,
+      "fraction": 0.12222222222222222
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 40,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 10,
+      "fraction": 0.1111111111111111
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 41,
+      "aa": "G",
+      "is_mutation": false,
+      "property": "特殊",
+      "count": 67,
+      "fraction": 0.7444444444444445
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 41,
+      "aa": "M",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 8,
+      "fraction": 0.08888888888888889
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 41,
+      "aa": "F",
+      "is_mutation": true,
+      "property": "芳香",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 41,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 5,
+      "fraction": 0.05555555555555555
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 41,
+      "aa": "L",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 3,
+      "fraction": 0.03333333333333333
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 41,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 1,
+      "fraction": 0.011111111111111112
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 54,
+      "aa": "C",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 25,
+      "fraction": 0.2777777777777778
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 54,
+      "aa": "G",
+      "is_mutation": true,
+      "property": "特殊",
+      "count": 24,
+      "fraction": 0.26666666666666666
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 54,
+      "aa": "I",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 13,
+      "fraction": 0.14444444444444443
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 54,
+      "aa": "V",
+      "is_mutation": false,
+      "property": "疏水",
+      "count": 13,
+      "fraction": 0.14444444444444443
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 54,
+      "aa": "A",
+      "is_mutation": true,
+      "property": "疏水",
+      "count": 9,
+      "fraction": 0.1
+    },
+    {
+      "method": "knowledge_agent",
+      "position": 54,
+      "aa": "T",
+      "is_mutation": true,
+      "property": "极性",
+      "count": 6,
+      "fraction": 0.06666666666666667
+    }
+  ],
+  "mutation_order_descriptive": [
+    {
+      "method": "knowledge_agent",
+      "n_mutations": 1,
+      "n_recommendations": 3,
+      "n_unique_variants": 1,
+      "mean_fitness": 0.377105030763,
+      "best_fitness": 0.377105030763,
+      "mean_predicted_fitness": 0.6041429441968632
+    },
+    {
+      "method": "knowledge_agent",
+      "n_mutations": 2,
+      "n_recommendations": 19,
+      "n_unique_variants": 8,
+      "mean_fitness": 1.3468439337515263,
+      "best_fitness": 2.55275331409,
+      "mean_predicted_fitness": 0.6210686794290118
+    },
+    {
+      "method": "knowledge_agent",
+      "n_mutations": 3,
+      "n_recommendations": 68,
+      "n_unique_variants": 26,
+      "mean_fitness": 0.9793325369048764,
+      "best_fitness": 4.17536308294,
+      "mean_predicted_fitness": 0.5798382070203362
+    },
+    {
+      "method": "model",
+      "n_mutations": 3,
+      "n_recommendations": 19,
+      "n_unique_variants": 8,
+      "mean_fitness": 2.580979341686426,
+      "best_fitness": 5.39813473309,
+      "mean_predicted_fitness": 1.420689550943745
+    },
+    {
+      "method": "model",
+      "n_mutations": 4,
+      "n_recommendations": 71,
+      "n_unique_variants": 27,
+      "mean_fitness": 1.846039446555948,
+      "best_fitness": 4.82340475447,
+      "mean_predicted_fitness": 1.4544089530348097
+    },
+    {
+      "method": "random",
+      "n_mutations": 2,
+      "n_recommendations": 5,
+      "n_unique_variants": 5,
+      "mean_fitness": 0.238703704103108,
+      "best_fitness": 1.17241099352,
+      "mean_predicted_fitness": 0.11076064525151867
+    },
+    {
+      "method": "random",
+      "n_mutations": 3,
+      "n_recommendations": 16,
+      "n_unique_variants": 16,
+      "mean_fitness": 0.2848491881083869,
+      "best_fitness": 3.00936734133,
+      "mean_predicted_fitness": 0.16736726464543328
+    },
+    {
+      "method": "random",
+      "n_mutations": 4,
+      "n_recommendations": 69,
+      "n_unique_variants": 69,
+      "mean_fitness": 0.03124064309751768,
+      "best_fitness": 0.903618494455,
+      "mean_predicted_fitness": 0.03153227623723605
+    },
+    {
+      "method": "rule_agent",
+      "n_mutations": 1,
+      "n_recommendations": 3,
+      "n_unique_variants": 1,
+      "mean_fitness": 0.377105030763,
+      "best_fitness": 0.377105030763,
+      "mean_predicted_fitness": 0.6298381661703928
+    },
+    {
+      "method": "rule_agent",
+      "n_mutations": 2,
+      "n_recommendations": 10,
+      "n_unique_variants": 4,
+      "mean_fitness": 1.6690584583707,
+      "best_fitness": 1.95393139281,
+      "mean_predicted_fitness": 0.7395310074347526
+    },
+    {
+      "method": "rule_agent",
+      "n_mutations": 3,
+      "n_recommendations": 34,
+      "n_unique_variants": 16,
+      "mean_fitness": 1.0631001564054794,
+      "best_fitness": 3.93032801791,
+      "mean_predicted_fitness": 0.7943803228478074
+    },
+    {
+      "method": "rule_agent",
+      "n_mutations": 4,
+      "n_recommendations": 43,
+      "n_unique_variants": 22,
+      "mean_fitness": 2.145735447756737,
+      "best_fitness": 3.45403421045,
+      "mean_predicted_fitness": 0.8590211300026057
+    }
+  ],
+  "notes": [
+    "Only four prespecified assay positions can change; frequency is not discovery of new key positions.",
+    "Counts include repeated selection across seeds; seeds share one initial data split.",
+    "Pool is the common public catalogue; knowledge policy uses a restricted subset, so enrichment is descriptive.",
+    "Mutation-order groups have unequal counts and selection bias; this is NOT an equal-budget single/double/multi-mutant optimization experiment."
+  ]
+}

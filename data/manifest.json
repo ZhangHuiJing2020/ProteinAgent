@@ -1,0 +1,27 @@
+{
+  "dataset": "GB1 four-site binding assay",
+  "reference": "Wu et al., eLife 2016;5:e16965",
+  "source_url": "https://api.github.com/repos/J-SNACKKB/FLIP/git/blobs/ab203c77b591cec9cac8263afcc1ea172c979d8b",
+  "source_git_blob": "ab203c77b591cec9cac8263afcc1ea172c979d8b",
+  "source_sha256": "85692d808dcd3ae54fa2ac31f4e590858d4582369b6c7b05df299b9b6c383bff",
+  "source_rows": 149361,
+  "valid_unique_rows": 149361,
+  "invalid_rows_removed": 0,
+  "duplicate_rows_aggregated": 0,
+  "split_seed": 42,
+  "split_counts": {
+    "unused": 138161,
+    "pool": 8000,
+    "test": 2048,
+    "train": 768,
+    "validation": 384
+  },
+  "wt_key": "VDGV",
+  "wt_sequence": "MQYKLILNGKTLKGETTTEAVDAATAEKVFKQYANDNGVDGEWTYDDATKTFTVTE",
+  "wt_fitness": 1.0,
+  "target": "Published nonnegative binding fitness; higher is better. Fit on log1p(fitness).",
+  "sequence_note": "First 56 residues (MQY...VTE) of source WT sequence; longer FLIP/PDB fusion tail omitted consistently. Key and numbering follow V39/D40/G41/V54.",
+  "source_keep_note": "Use all finite nonnegative source fitness values, including keep=False; do not use FLIP prefiltered keep flag or official splits. Zero fitness is retained. Low-count measurement noise remains a limitation.",
+  "license": "Original assay CC BY 4.0; FLIP modifications AFL-3.0. See THIRD_PARTY.md.",
+  "split_note": "Custom random split; not official FLIP extrapolation splits. Test never used as round oracle."
+}

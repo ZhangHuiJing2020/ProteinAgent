@@ -1,0 +1,41 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      EVOLVE_REQUIRE_AUTH: "1"
+      EVOLVE_USERNAME: ${EVOLVE_USERNAME:-researcher}
+      EVOLVE_PASSWORD: ${EVOLVE_PASSWORD:?Set EVOLVE_PASSWORD in your local .env}
+      LLM_ENABLED: "0"
+    expose:
+      - "8000"
+    cpus: 2.0
+    mem_limit: 2g
+    pids_limit: 128
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      EVOLVE_DOMAIN: ${EVOLVE_DOMAIN:?Set EVOLVE_DOMAIN in your local .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+volumes:
+  caddy_data:
+  caddy_config:

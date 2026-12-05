@@ -1,0 +1,269 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "source_sha256",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_variant_labels_match_source",
+      "passed": true,
+      "detail": "n=149361"
+    },
+    {
+      "check": "all_sequences_match_source_first56",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "partitions_mutually_disjoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "initial_manifest_matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge_validation_metrics_recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ridge_test_metrics_recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "forest_validation_metrics_recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "forest_test_metrics_recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "baseline_selected_on_validation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_random_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_random_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_random_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_model_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_model_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_model_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_rule_agent_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_rule_agent_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_rule_agent_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_knowledge_agent_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_knowledge_agent_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11_knowledge_agent_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_random_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_random_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_random_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_model_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_model_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_model_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_rule_agent_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_rule_agent_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_rule_agent_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_knowledge_agent_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_knowledge_agent_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29_knowledge_agent_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_random_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_random_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_random_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_model_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_model_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_model_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_rule_agent_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_rule_agent_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_rule_agent_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_knowledge_agent_r1_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_knowledge_agent_r2_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47_knowledge_agent_r3_selected_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_summaries_recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_360_prediction_snapshots_recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_claimed_llm_execution",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "report_5_pages",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "report_discloses_rule_mode",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "n_recommendations_recomputed": 360,
+  "not_verified": [
+    "Actual LLM provider calls",
+    "Independent initial data splits",
+    "Cloud/Docker build",
+    "Other-device LAN connection",
+    "GitHub publishing"
+  ],
+  "evidence_scope": "Recomputed existing rules-only experiments; no new LLM or wet-lab experiments."
+}
